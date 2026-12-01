@@ -24,6 +24,6 @@
     "test:new-class": "node --test tests/new-class.test.mjs"
   },
   "devDependencies": {
-    "playwright": "1.65.0"
+    "playwright": "1.65.1"
   }
 }
